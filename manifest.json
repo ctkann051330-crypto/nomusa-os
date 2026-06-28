@@ -1,5 +1,5 @@
 {
-  "name": "노무사OS V50 CORE",
+  "name": "노무사OS V51 Smart Review",
   "short_name": "노무사OS",
   "start_url": "./index.html",
   "scope": "./",
@@ -7,6 +7,6 @@
   "orientation": "portrait",
   "background_color": "#f4f6fb",
   "theme_color": "#111827",
-  "description": "노무사OS 핵심 기능 안정화 버전",
+  "description": "교재 사진 기반 출퇴근 복습세트 생성 시스템",
   "icons": []
 }
