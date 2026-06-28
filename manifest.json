@@ -1,12 +1,12 @@
 {
-  "name": "노무사OS v30",
+  "name": "노무사OS V50 CORE",
   "short_name": "노무사OS",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#f3f4f6",
-  "theme_color": "#101827",
-  "description": "공인노무사 직장인 수험생용 모바일 합격 시스템",
+  "background_color": "#f4f6fb",
+  "theme_color": "#111827",
+  "description": "노무사OS 핵심 기능 안정화 버전",
   "icons": []
 }
